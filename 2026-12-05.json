@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-05",
+ "source_sha": "96ce4127fe648a6f",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 137.99,
+ "bytes": 828288,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "원태인 선수 계약 및 스포츠 현황",
+   "start": 5.84
+  },
+  {
+   "title": "방송 및 미디어 트렌드",
+   "start": 16.14
+  },
+  {
+   "title": "연예계 및 해외 이슈",
+   "start": 42.37
+  },
+  {
+   "title": "공공 범죄 및 법적 분쟁 사건",
+   "start": 71.14
+  },
+  {
+   "title": "정치 및 정보기술(AI) 동향",
+   "start": 95.57
+  },
+  {
+   "title": "사회, 생활 및 공감 문화",
+   "start": 117.74
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-06T00:20:30+09:00",
+ "latency": 27.8
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-03",
+ "source_sha": "55fef1e4d85e472c",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 111.27,
+ "bytes": 668016,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "대형 걸그룹 열애설 및 관련 이슈",
+   "start": 6.49
+  },
+  {
+   "title": "SSG랜더스의 구자욱 영입",
+   "start": 23.21
+  },
+  {
+   "title": "어린이집 및 학교 사건 사고",
+   "start": 45.53
+  },
+  {
+   "title": "기업 및 부동산 소식",
+   "start": 61.89
+  },
+  {
+   "title": "사건, 사고 및 근황 소식",
+   "start": 74.5
+  },
+  {
+   "title": "기타 화제글",
+   "start": 90.95
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-04T00:20:35+09:00",
+ "latency": 26.9
+}

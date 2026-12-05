@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-04",
+ "source_sha": "d2b48b50fff9b451",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 123.12,
+ "bytes": 739008,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "생굴 근황",
+   "start": 6.43
+  },
+  {
+   "title": "이삭토스트 근황",
+   "start": 14.19
+  },
+  {
+   "title": "사건, 사고 및 재판 관련",
+   "start": 24.03
+  },
+  {
+   "title": "연예인 및 인물 소식",
+   "start": 47.36
+  },
+  {
+   "title": "업계 및 상업 트렌드",
+   "start": 71.48
+  },
+  {
+   "title": "친일재산조사위 특별법 투표 관련",
+   "start": 92.84
+  },
+  {
+   "title": "서브컬처 및 기타",
+   "start": 107.54
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-05T00:20:42+09:00",
+ "latency": 27.1
+}

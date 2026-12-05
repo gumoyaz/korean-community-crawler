@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-30",
+ "source_sha": "d728360e1d5d08ee",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 132.44,
+ "bytes": 795024,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "고 조준우 일병 사건과 관련 논란",
+   "start": 5.88
+  },
+  {
+   "title": "호남 반도체 영상 및 삼성전자 현황",
+   "start": 25.23
+  },
+  {
+   "title": "남경주, 김준표 등 인물 관련 이슈",
+   "start": 37.99
+  },
+  {
+   "title": "세종시 중학교 사건 및 다큐멘터리 근황",
+   "start": 64.01
+  },
+  {
+   "title": "캐나다 및 사회, 경제적 현상",
+   "start": 80.21
+  },
+  {
+   "title": "연예계 및 온라인 커뮤니티 주제",
+   "start": 106.12
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-01T00:20:39+09:00",
+ "latency": 27.7
+}

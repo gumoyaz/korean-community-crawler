@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-28",
+ "source_sha": "4a7cb5819e5d10a1",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 118.52,
+ "bytes": 711504,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "라이브 방송 사고 및 연예계 소식",
+   "start": 6.63
+  },
+  {
+   "title": "공적 업무 및 사회 이슈",
+   "start": 29.44
+  },
+  {
+   "title": "정치 및 집회 현장",
+   "start": 49.66
+  },
+  {
+   "title": "경제 및 물가 변동",
+   "start": 59.77
+  },
+  {
+   "title": "일상 및 커뮤니티 화제",
+   "start": 72.73
+  },
+  {
+   "title": "기타",
+   "start": 103.87
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-11-29T00:50:31+09:00",
+ "latency": 26.7
+}
