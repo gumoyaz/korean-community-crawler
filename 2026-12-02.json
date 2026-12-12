@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-02",
+ "source_sha": "a26a4c9d5756e637",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 111.49,
+ "bytes": 669312,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "반도체 초과세수와 지역 현안",
+   "start": 6.44
+  },
+  {
+   "title": "부동산과 세금 관련 사연",
+   "start": 22.12
+  },
+  {
+   "title": "직장과 취미 생활",
+   "start": 35.19
+  },
+  {
+   "title": "방송 및 인물 관련 화제",
+   "start": 50.15
+  },
+  {
+   "title": "일상 및 커뮤니티 화제 글",
+   "start": 63.57
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-03T00:30:45+09:00",
+ "latency": 27.5
+}

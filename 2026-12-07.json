@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-07",
+ "source_sha": "1ac7188c75d60d83",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 137.53,
+ "bytes": 825552,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "직장 및 노사 갈등 이슈",
+   "start": 5.58
+  },
+  {
+   "title": "해외 뉴스 및 IT 이슈",
+   "start": 19.53
+  },
+  {
+   "title": "연예 및 인물 소식",
+   "start": 58.5
+  },
+  {
+   "title": "문화 및 사회 관련 글",
+   "start": 73.71
+  },
+  {
+   "title": "건강 및 생활 정보",
+   "start": 103.08
+  },
+  {
+   "title": "기타 커뮤니티 소식",
+   "start": 115.3
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-08T00:20:32+09:00",
+ "latency": 30.9
+}

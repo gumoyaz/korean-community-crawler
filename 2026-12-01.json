@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-01",
+ "source_sha": "de87089545c1d212",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 127.69,
+ "bytes": 766512,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "전소연 관련 게시글",
+   "start": 6.34
+  },
+  {
+   "title": "분당 초등학교 교육 논란",
+   "start": 22.11
+  },
+  {
+   "title": "연예계 및 방송인 관련 소식",
+   "start": 33.38
+  },
+  {
+   "title": "사회적 이슈 및 실시간 소식",
+   "start": 69.09
+  },
+  {
+   "title": "온라인 문화 및 커뮤니티 트렌드",
+   "start": 90.33
+  },
+  {
+   "title": "기타 개인사 및 정보",
+   "start": 113.31
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-02T00:20:31+09:00",
+ "latency": 26.6
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-29",
+ "source_sha": "1b6f5e5022dbc404",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 135.47,
+ "bytes": 813168,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "호남 반도체 영상 삭제",
+   "start": 6.22
+  },
+  {
+   "title": "연예계 및 영화 관련 소식",
+   "start": 16.39
+  },
+  {
+   "title": "중고거래 및 일상 관련 화제",
+   "start": 48.68
+  },
+  {
+   "title": "사회 이슈 및 집회",
+   "start": 74.99
+  },
+  {
+   "title": "부동산 및 일본 관련 소식",
+   "start": 104.08
+  },
+  {
+   "title": "깨진 문자열 게시글",
+   "start": 121.13
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-11-30T00:20:32+09:00",
+ "latency": 27.6
+}

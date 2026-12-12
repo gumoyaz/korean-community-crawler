@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-06",
+ "source_sha": "d899df36d8388d3f",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 142.18,
+ "bytes": 853488,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "기후 변화 및 사회적 이슈",
+   "start": 6.06
+  },
+  {
+   "title": "연예 및 팬 문화",
+   "start": 39.74
+  },
+  {
+   "title": "스포츠 및 사건사고",
+   "start": 76.53
+  },
+  {
+   "title": "가정 및 일상 속 대화",
+   "start": 92.8
+  },
+  {
+   "title": "인물 관련 논란 및 소식",
+   "start": 110.32
+  },
+  {
+   "title": "인터넷 화제의 인물 및 기타 이슈",
+   "start": 125.35
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-07T00:20:28+09:00",
+ "latency": 28.0
+}

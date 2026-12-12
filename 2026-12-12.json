@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-12",
+ "source_sha": "1e5880e697a312e5",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 152.14,
+ "bytes": 913248,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "이삭토스트 매장 및 알바생 관련 이슈",
+   "start": 6.45
+  },
+  {
+   "title": "금융 및 투자 소식",
+   "start": 23.42
+  },
+  {
+   "title": "정치 및 사법 관련 게시글",
+   "start": 43.02
+  },
+  {
+   "title": "상품 가격 및 상업 서비스 불만",
+   "start": 64.05
+  },
+  {
+   "title": "자영업 및 사회, 청년 특징",
+   "start": 83.47
+  },
+  {
+   "title": "방송, 연예 및 기타 소문",
+   "start": 96.88
+  },
+  {
+   "title": "일상 및 뷰티 팁",
+   "start": 109.61
+  },
+  {
+   "title": "개인사 및 게임 공지사항",
+   "start": 132.92
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-12T12:10:30+09:00",
+ "latency": 28.5
+}
