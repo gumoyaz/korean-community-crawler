@@ -281,10 +281,11 @@ def _format_posts_for_prompt(posts: list) -> str:
     return '\n'.join(lines)
 
 
-def generate_deep_summary(posts: list, date: str | None = None) -> str:
+def generate_deep_summary(posts: list, date: str | None = None, *, fallback: bool = True) -> str:
     """
     Call Gemini to produce a deep, narrative daily summary.
     Returns the markdown string, or '' on failure (원인은 로그로 남긴다).
+    fallback=False면 기본 모델만 쓴다(gemini.generate 참고).
     """
     if not gemini.available():
         print('[Daily] GOOGLE_API_KEY 없음 - 데일리 생성 건너뜀', flush=True)
@@ -326,7 +327,7 @@ def generate_deep_summary(posts: list, date: str | None = None) -> str:
 """
 
     # 3.x는 thinking 토큰도 출력 한도에 포함된다 → 잘림(MAX_TOKENS) 방지용 여유
-    text = gemini.generate(prompt, max_output_tokens=16384)
+    text = gemini.generate(prompt, max_output_tokens=16384, fallback=fallback)
     if text:
         print(f'[Daily] {date} 깊은 요약 생성 완료 ({len(text)}자, {gemini.last_model or gemini.MODEL}, 글 {count}개)',
               flush=True)

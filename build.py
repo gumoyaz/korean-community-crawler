@@ -78,6 +78,11 @@ DAILY_FINAL_END_HOUR = MERGE_PREV_END_HOUR   # 크롤러가 전날 목록을 같
 # 데일리 생성이 실패하면 이 간격(분)을 두고 재시도한다. 매 실행(10분)마다 재시도하면 같은 입력으로
 # 계속 실패할 때(SAFETY 차단 등) 크롤러 AI 요약과 같이 쓰는 무료 일일 한도(RPD)를 몇 시간 만에 다 쓴다.
 DAILY_RETRY_MIN = 30
+# 최종본은 이 시각(KST) 전까지 기본 모델만 쓰고, 실패하면 DAILY_FINAL_RETRY_MIN 뒤 다시 기본 모델로 시도한다.
+# 00:10에 3.6·3.5가 같이 503(high demand)인 날이 잦아 11/20~12/14 최종본 25개 중 8개를 Flash Lite가 썼다(그때 기본은 3.6).
+# 정오본이 이미 있어 그동안 사이트에 빈칸은 없다. 이 시각부터는 예비 모델도 써서 최종본을 꼭 만든다(02시 전 3번)
+DAILY_FINAL_FALLBACK_FROM = (1, 30)
+DAILY_FINAL_RETRY_MIN = 10
 # 데일리 음성(Gemini TTS). 한 실행에 최대 1개, 최근 tts.BACKFILL_DAYS일 리포트 중 음성이 없거나 옛 내용인 것을
 # 최신 날짜부터. TTS 무료 한도(RPM·RPD)는 문서에 없어(2026-09 기준) 하루 시도 횟수로 막는다.
 TTS_RETRY_MIN = 30              # 실패 후 재시도 간격(분). Publish audio 실패가 처음이면 이 간격
@@ -344,7 +349,10 @@ def _maybe_generate_daily(posts: list, now: datetime,
     반환: (만든 날짜 또는 None, 마지막 생성 실패 시각 — state.json에 남겨 재시도 간격 계산에 쓴다)"""
     posts = [p for p in posts if not p.get('prev_day')]
     today = now.strftime('%Y-%m-%d')
+    fallback, retry_min = True, DAILY_RETRY_MIN
     if DAILY_FINAL_START <= (now.hour, now.minute) and now.hour < DAILY_FINAL_END_HOUR:
+        fallback = (now.hour, now.minute) >= DAILY_FINAL_FALLBACK_FROM
+        retry_min = DAILY_FINAL_RETRY_MIN
         target = (now - timedelta(days=1)).strftime('%Y-%m-%d')
         if _is_final(daily.get_summary(target), target):
             _log(f'[Daily] {target} 최종본 이미 있음')
@@ -372,19 +380,21 @@ def _maybe_generate_daily(posts: list, now: datetime,
         return None, failed_at
     if failed_at and failed_at.astimezone(KST).strftime('%Y-%m-%d') == today:
         waited = (now - failed_at).total_seconds() / 60
-        if 0 <= waited < DAILY_RETRY_MIN:
-            _log(f'[Daily] {target} skip: {waited:.0f}분 전 생성 실패 — {DAILY_RETRY_MIN}분 간격으로 재시도')
+        if 0 <= waited < retry_min:
+            _log(f'[Daily] {target} skip: {waited:.0f}분 전 생성 실패 — {retry_min}분 간격으로 재시도')
             return None, failed_at
-    _log(f'[Daily] {target} {kind} 생성 시작 (게시글 {len(posts)}개, 커뮤니티 {n_src}곳)')
+    _log(f'[Daily] {target} {kind} 생성 시작 (게시글 {len(posts)}개, 커뮤니티 {n_src}곳'
+         + ('' if fallback else f', {DAILY_FINAL_FALLBACK_FROM[0]:02d}:{DAILY_FINAL_FALLBACK_FROM[1]:02d} 전이라 기본 모델만')
+         + ')')
     try:
-        md = daily.generate_deep_summary(posts, target)
+        md = daily.generate_deep_summary(posts, target, fallback=fallback)
         if not md:
-            _log(f'[Daily] {target} 생성 실패 — {DAILY_RETRY_MIN}분 뒤 재시도')
+            _log(f'[Daily] {target} 생성 실패 — {retry_min}분 뒤 재시도')
             return None, now
         # generated_at은 판단에 쓴 시각(now)으로 — 최종본 여부(_is_final)가 이 값의 날짜로 정해진다
         path = daily.save_summary(target, md, posts, generated_at=_iso(now))
     except Exception as e:
-        _log(f'[Daily] {target} 오류: {type(e).__name__}: {e} — {DAILY_RETRY_MIN}분 뒤 재시도')
+        _log(f'[Daily] {target} 오류: {type(e).__name__}: {e} — {retry_min}분 뒤 재시도')
         return None, now
     _log(f'[Daily] {target} 저장: {path}')
     return target, None

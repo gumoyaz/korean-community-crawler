@@ -36,7 +36,11 @@ except ImportError:
 
 # 2026-10-11 기본을 3.8 → 3.6으로 바꿨다(사용자 결정). 10/4~11 데일리 8개 중 3.8이 쓴 것은 3개뿐이고, 같은 날 테스트에서
 # 3.8은 60초 무응답·3.6은 1.4~1.7초. 3.8이 기본이면 재시도에 예산 절반을 쓴 뒤에야 예비로 넘어갔다
-DEFAULT_MODEL = 'gemini-3.6-flash'
+# 2026-12-14 기본을 3.6 → Gemini 4 Hydrogen으로 바꿨다(사용자 결정). 11/20~12/14 데일리 최종본 25개 중 8개는 00:10에
+# 3.6·3.5가 같이 503이라 Flash Lite가 썼고, 같은 날 낮에도 3.6은 503. Hydrogen은 무료 키로 되는 유일한 Gemini 4이고
+# (Argon 404, Carbon·Neon 무료 한도 없음) 짧은 질문 4.7초, 12/13 데일리 입력 26초에 작성 원칙을 지켰다(1회 비교).
+# 무료 일일 한도(RPD)는 모른다. 3.6은 첫째 예비로 둔다
+DEFAULT_MODEL = 'gemini-4-hydrogen'
 MODEL = (os.environ.get('GEMINI_MODEL', '').strip() or DEFAULT_MODEL).removeprefix('models/')
 
 # 기본 모델이 실패하면 차례로 넘겨 보는 예비 모델들 (무료 한도는 모델마다 따로).
@@ -48,7 +52,8 @@ MODEL = (os.environ.get('GEMINI_MODEL', '').strip() or DEFAULT_MODEL).removepref
 # 2026-10-11 3.5 은퇴 예정(사용자 안내) → 대신 3.1 Flash Lite(같은 날 2.4초 정상 응답)를 넣었다. 3.5·3.5 Lite는 은퇴 전까지
 # 남겨 둔다 — 은퇴 뒤에는 404로 바로 실패해 다음 차례로 넘어가므로 시간을 거의 안 쓴다. 3.1 Pro Preview는 무료 키로 0.4초 만에 거절.
 # 3.8은 무응답이 잦아(남은 시간을 다 쓸 수 있어) 빠르게 답하는 모델 뒤에 둔다
-DEFAULT_FALLBACK_MODELS = 'gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.7-flash'
+DEFAULT_FALLBACK_MODELS = ('gemini-3.6-flash,gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash,gemini-3.5-flash-lite,'
+                           'gemini-3.7-flash')
 _fb = os.environ.get('GEMINI_FALLBACK_MODEL', '').strip() or DEFAULT_FALLBACK_MODELS
 FALLBACK_MODELS = ([] if _fb.lower() in ('none', 'off', '0') else
                    [m for m in dict.fromkeys(x.strip().removeprefix('models/') for x in _fb.split(','))
@@ -241,7 +246,7 @@ FALLBACK_MIN_SECONDS = 15
 
 
 def generate(prompt: str, *, max_output_tokens: int = 8192, temperature: float | None = None,
-             timeout: int = 120) -> str:
+             timeout: int = 120, fallback: bool = True) -> str:
     """
     성공(finishReason == 'STOP')이면 텍스트, 그 외(키 없음/HTTP 오류/candidates 없음/MAX_TOKENS/SAFETY 등)는 ''.
     실패 원인은 print로 한 줄 남긴다. 키 값은 절대 출력하지 않는다.
@@ -250,6 +255,7 @@ def generate(prompt: str, *, max_output_tokens: int = 8192, temperature: float |
     값을 주면 모델과 관계없이 그대로 보낸다.
     기본 모델이 실패하면 FALLBACK_MODELS를 차례로 1번씩 시도한다. 전체 소요는 약 2×timeout 이내이고,
     기본 모델의 재시도는 그 절반 안에서만 해서 예비 모델에 시간을 남긴다.
+    fallback=False면 기본 모델만 시도한다(호출부가 나중에 다시 부를 때 — 데일리 최종본).
     실패 종류는 last_error, 결과를 낸(마지막으로 시도한) 모델은 last_model.
     """
     global last_error, last_model
@@ -270,6 +276,9 @@ def generate(prompt: str, *, max_output_tokens: int = 8192, temperature: float |
         return text
 
     primary_error = last_error
+    if not fallback:
+        print(f'[Gemini] {MODEL} 실패({last_error}) — 예비 모델은 쓰지 않음(호출부가 다시 시도)', flush=True)
+        return ''
     for fb in FALLBACK_MODELS:
         remaining = budget - (time.monotonic() - t0)
         if remaining < FALLBACK_MIN_SECONDS:
