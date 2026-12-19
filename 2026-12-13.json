@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-13",
+ "source_sha": "dadbb359faa20c6b",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 121.53,
+ "bytes": 729504,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "시국선언 및 정치권 동향",
+   "start": 7.18
+  },
+  {
+   "title": "대인 관계와 가족",
+   "start": 21.39
+  },
+  {
+   "title": "방송인 및 미디어 관련 이슈",
+   "start": 48.32
+  },
+  {
+   "title": "온라인 콘텐츠 및 커뮤니티 트렌드",
+   "start": 75.33
+  },
+  {
+   "title": "사회 현상 및 정보",
+   "start": 91.71
+  },
+  {
+   "title": "사적인 사연 및 기타",
+   "start": 111.03
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-14T00:20:26+09:00",
+ "latency": 28.7
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-09",
+ "source_sha": "5090b86e59e24197",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 135.84,
+ "bytes": 815328,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "김유정 일본 방문 관련 게시글",
+   "start": 6.51
+  },
+  {
+   "title": "연예계 및 스타 관련 소식",
+   "start": 20.36
+  },
+  {
+   "title": "간병비 급여화 추진 속보",
+   "start": 44.32
+  },
+  {
+   "title": "해외 이슈 및 인물",
+   "start": 63.24
+  },
+  {
+   "title": "사이트 개편 및 기능 문의",
+   "start": 79.16
+  },
+  {
+   "title": "생활, 음식, 취미 및 경험담",
+   "start": 90.09
+  },
+  {
+   "title": "주식시장 및 사건 소식",
+   "start": 108.08
+  },
+  {
+   "title": "연애 및 남녀 관계 논쟁",
+   "start": 119.04
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-10T00:20:36+09:00",
+ "latency": 28.6
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "source_sha": "132315ee54d5e597",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 112.66,
+ "bytes": 676368,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "정치, 경제, 사회 이슈",
+   "start": 6.24
+  },
+  {
+   "title": "유명인 및 방송 관련",
+   "start": 24.83
+  },
+  {
+   "title": "소비, 생활, 경제 수준",
+   "start": 43.09
+  },
+  {
+   "title": "연애, 가족, 인간관계",
+   "start": 65.85
+  },
+  {
+   "title": "취업, 자격증, 직장",
+   "start": 81.05
+  },
+  {
+   "title": "기타 일상, 취미",
+   "start": 95.23
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-19T00:20:58+09:00",
+ "latency": 27.4
+}

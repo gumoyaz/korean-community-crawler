@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-14",
+ "source_sha": "39e9d7da4f403e1f",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 158.77,
+ "bytes": 952992,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "부동산, 금융 및 소송 경험담",
+   "start": 6.13
+  },
+  {
+   "title": "일본 식품소비세 인하 및 국내외 소비, 유통",
+   "start": 45.79
+  },
+  {
+   "title": "연예, 유튜버 및 문화계 소식",
+   "start": 76.2
+  },
+  {
+   "title": "인물, 사회 이슈",
+   "start": 96.96
+  },
+  {
+   "title": "일상, 아르바이트 및 가족 이야기",
+   "start": 106.66
+  },
+  {
+   "title": "온라인 논쟁 및 기타 화제",
+   "start": 132.21
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-15T00:20:42+09:00",
+ "latency": 31.3
+}

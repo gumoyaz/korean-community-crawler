@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-10",
+ "source_sha": "d49fb70136370e12",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 143.63,
+ "bytes": 862128,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "조희대 대법원장 대국민 담화",
+   "start": 7.39
+  },
+  {
+   "title": "간병비 급여화 및 의료, 생활 관련 소식",
+   "start": 17.0
+  },
+  {
+   "title": "보안 및 온라인 커뮤니티 이슈",
+   "start": 48.1
+  },
+  {
+   "title": "대중문화 및 인물 관련 게시글",
+   "start": 69.13
+  },
+  {
+   "title": "남녀관계 및 사연",
+   "start": 91.53
+  },
+  {
+   "title": "사회 현상 및 기타 사건사고",
+   "start": 124.37
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-11T00:20:33+09:00",
+ "latency": 29.8
+}

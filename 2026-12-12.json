@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-12",
+ "source_sha": "41197cffce7079d1",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 137.1,
+ "bytes": 822960,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "시국 및 정책, 인물 관련 이슈",
+   "start": 8.05
+  },
+  {
+   "title": "세대 및 연령대 관련 담론",
+   "start": 30.3
+  },
+  {
+   "title": "동탄국제고 시험장 풍경",
+   "start": 42.52
+  },
+  {
+   "title": "피부 관리 및 화장품 사용",
+   "start": 66.55
+  },
+  {
+   "title": "매장 및 상점 소식",
+   "start": 80.88
+  },
+  {
+   "title": "방송, 영화 및 인물 소식",
+   "start": 97.93
+  },
+  {
+   "title": "기타 화제 및 게임 공지",
+   "start": 116.86
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-13T00:20:25+09:00",
+ "latency": 29.5
+}

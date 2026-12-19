@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-08",
+ "source_sha": "a51844a0d70f1f8c",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 118.47,
+ "bytes": 711216,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "뉴진스 관련 이슈",
+   "start": 6.23
+  },
+  {
+   "title": "정치 및 인물 관련 언급",
+   "start": 19.71
+  },
+  {
+   "title": "사회 및 사건, 사고 이슈",
+   "start": 39.65
+  },
+  {
+   "title": "경제 및 기업 관련 소식",
+   "start": 68.52
+  },
+  {
+   "title": "커뮤니티 및 기타 화제글",
+   "start": 85.31
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-09T01:00:59+09:00",
+ "latency": 25.8
+}

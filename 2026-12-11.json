@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-11",
+ "source_sha": "699edb3d61c35700",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 124.22,
+ "bytes": 745632,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "사회 및 정세 관련 발표",
+   "start": 6.52
+  },
+  {
+   "title": "가격 및 부동산 이슈",
+   "start": 21.3
+  },
+  {
+   "title": "연예 및 인물 관련 논란",
+   "start": 41.9
+  },
+  {
+   "title": "인터넷 문화 및 게임, 취미",
+   "start": 60.16
+  },
+  {
+   "title": "남녀 관계 및 연애 고민",
+   "start": 85.87
+  },
+  {
+   "title": "기타 사건 사고 및 해외 이슈",
+   "start": 104.11
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-12T00:20:35+09:00",
+ "latency": 28.3
+}

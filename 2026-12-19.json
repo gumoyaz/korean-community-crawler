@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-19",
+ "source_sha": "74395d25d5653c17",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 124.95,
+ "bytes": 750096,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "방송 및 연예계 소식",
+   "start": 5.85
+  },
+  {
+   "title": "국제 정세 및 사회 이슈",
+   "start": 31.6
+  },
+  {
+   "title": "크리에이터 및 인물 관련 소식",
+   "start": 61.13
+  },
+  {
+   "title": "상품 및 일상 생활 이슈",
+   "start": 83.74
+  },
+  {
+   "title": "인터넷 문화 및 기타 이슈",
+   "start": 101.9
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-20T01:40:32+09:00",
+ "latency": 92.4
+}
