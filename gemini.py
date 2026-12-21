@@ -40,7 +40,10 @@ except ImportError:
 # 3.6·3.5가 같이 503이라 Flash Lite가 썼고, 같은 날 낮에도 3.6은 503. Hydrogen은 무료 키로 되는 유일한 Gemini 4이고
 # (Argon 404, Carbon·Neon 무료 한도 없음) 짧은 질문 4.7초, 12/13 데일리 입력 26초에 작성 원칙을 지켰다(1회 비교).
 # 무료 일일 한도(RPD)는 모른다. 3.6은 첫째 예비로 둔다
-DEFAULT_MODEL = 'gemini-4-hydrogen'
+# 2026-12-21 기본을 Hydrogen → Gemini 4 Helium으로 바꿨다(사용자 결정). Hydrogen은 무료 RPD가 20(429 quotaValue)이라
+# AI 요약·정오본·503 재시도로 다 쓰는 날이 생겨 12/15·19·20 최종본이 01:30까지 밀렸다. Helium은 12/21 테스트 7번 모두
+# 3~10초에 답했고, 데일리 5일치(바꾼 프롬프트)에서 지어낸 내용이 없었다. Helium 무료 RPD는 모른다
+DEFAULT_MODEL = 'gemini-4-helium'
 MODEL = (os.environ.get('GEMINI_MODEL', '').strip() or DEFAULT_MODEL).removeprefix('models/')
 
 # 기본 모델이 실패하면 차례로 넘겨 보는 예비 모델들 (무료 한도는 모델마다 따로).
@@ -52,7 +55,7 @@ MODEL = (os.environ.get('GEMINI_MODEL', '').strip() or DEFAULT_MODEL).removepref
 # 2026-10-11 3.5 은퇴 예정(사용자 안내) → 대신 3.1 Flash Lite(같은 날 2.4초 정상 응답)를 넣었다. 3.5·3.5 Lite는 은퇴 전까지
 # 남겨 둔다 — 은퇴 뒤에는 404로 바로 실패해 다음 차례로 넘어가므로 시간을 거의 안 쓴다. 3.1 Pro Preview는 무료 키로 0.4초 만에 거절.
 # 3.8은 무응답이 잦아(남은 시간을 다 쓸 수 있어) 빠르게 답하는 모델 뒤에 둔다
-DEFAULT_FALLBACK_MODELS = ('gemini-3.6-flash,gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash,gemini-3.5-flash-lite,'
+DEFAULT_FALLBACK_MODELS = ('gemini-3.6-flash,gemini-4-hydrogen,gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash,gemini-3.5-flash-lite,'
                            'gemini-3.7-flash')
 _fb = os.environ.get('GEMINI_FALLBACK_MODEL', '').strip() or DEFAULT_FALLBACK_MODELS
 FALLBACK_MODELS = ([] if _fb.lower() in ('none', 'off', '0') else
@@ -255,7 +258,8 @@ def generate(prompt: str, *, max_output_tokens: int = 8192, temperature: float |
     값을 주면 모델과 관계없이 그대로 보낸다.
     기본 모델이 실패하면 FALLBACK_MODELS를 차례로 1번씩 시도한다. 전체 소요는 약 2×timeout 이내이고,
     기본 모델의 재시도는 그 절반 안에서만 해서 예비 모델에 시간을 남긴다.
-    fallback=False면 기본 모델만 시도한다(호출부가 나중에 다시 부를 때 — 데일리 최종본).
+    fallback=False면 기본 모델만 시도한다(호출부가 나중에 다시 부를 때 — 데일리 최종본). 다만 기본 모델의
+    일일 한도가 끝났으면(quota_day) 다시 불러도 태평양 자정까지 실패하므로 예비 모델로 바로 넘어간다.
     실패 종류는 last_error, 결과를 낸(마지막으로 시도한) 모델은 last_model.
     """
     global last_error, last_model
@@ -276,7 +280,7 @@ def generate(prompt: str, *, max_output_tokens: int = 8192, temperature: float |
         return text
 
     primary_error = last_error
-    if not fallback:
+    if not fallback and last_error != 'quota_day':
         print(f'[Gemini] {MODEL} 실패({last_error}) — 예비 모델은 쓰지 않음(호출부가 다시 시도)', flush=True)
         return ''
     for fb in FALLBACK_MODELS:
