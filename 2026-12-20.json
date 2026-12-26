@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-20",
+ "source_sha": "77a443f6781eda22",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 150.44,
+ "bytes": 903024,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "국산 AI 이용 및 기술 관련 게시글",
+   "start": 6.97
+  },
+  {
+   "title": "정형돈과 지드래곤 관련 게시글",
+   "start": 19.69
+  },
+  {
+   "title": "방송 프로그램 및 방송 사고 관련 게시글",
+   "start": 38.91
+  },
+  {
+   "title": "연예계 인물 및 방송 관련 이슈",
+   "start": 60.03
+  },
+  {
+   "title": "연애, 결혼 및 인간관계 사연",
+   "start": 89.74
+  },
+  {
+   "title": "음식점 및 매장 이슈",
+   "start": 111.59
+  },
+  {
+   "title": "사회적 상황 및 기타 이슈",
+   "start": 124.76
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-21T01:40:36+09:00",
+ "latency": 28.9
+}

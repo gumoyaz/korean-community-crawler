@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-21",
+ "source_sha": "1e8efa2d8949e058",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 146.87,
+ "bytes": 881568,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "안원잘부 장기 휴재와 긴급 회동",
+   "start": 6.86
+  },
+  {
+   "title": "방송, 연예인 근황과 점술",
+   "start": 24.5
+  },
+  {
+   "title": "부부, 연애, 인간관계 사연",
+   "start": 55.68
+  },
+  {
+   "title": "불법 사금융 피해와 사건, 사고",
+   "start": 81.47
+  },
+  {
+   "title": "정치 여론조사",
+   "start": 113.36
+  },
+  {
+   "title": "문화, 일상, 미신",
+   "start": 124.46
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-22T00:20:48+09:00",
+ "latency": 29.5
+}

@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-25",
+ "source_sha": "e4fb10db8e5f08d8",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 130.09,
+ "bytes": 780912,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "한국은행 이전 및 노조 삭발식",
+   "start": 6.24
+  },
+  {
+   "title": "이지영 강의 중단 선언",
+   "start": 21.29
+  },
+  {
+   "title": "대학생 시위 및 관련 발언",
+   "start": 39.7
+  },
+  {
+   "title": "사회 및 생활 이슈",
+   "start": 63.53
+  },
+  {
+   "title": "연예 및 드라마 소식",
+   "start": 83.67
+  },
+  {
+   "title": "결혼과 이혼 이야기",
+   "start": 100.4
+  },
+  {
+   "title": "유머 및 기타",
+   "start": 114.36
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-26T00:20:33+09:00",
+ "latency": 25.9
+}

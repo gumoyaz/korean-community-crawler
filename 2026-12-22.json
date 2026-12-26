@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "source_sha": "dea299551c88dc77",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 126.3,
+ "bytes": 758160,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "연예인, 정치 관련 이슈",
+   "start": 7.64
+  },
+  {
+   "title": "에일리 이혼 및 연예인 언급",
+   "start": 29.78
+  },
+  {
+   "title": "게임 업계 및 경제 상황",
+   "start": 46.74
+  },
+  {
+   "title": "직장 생활 경험담",
+   "start": 66.93
+  },
+  {
+   "title": "연애, 결혼 및 일상 이야기",
+   "start": 80.85
+  },
+  {
+   "title": "기타 화제 및 정보",
+   "start": 105.89
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-23T00:20:31+09:00",
+ "latency": 28.5
+}

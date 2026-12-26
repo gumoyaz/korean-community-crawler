@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-17",
+ "source_sha": "70e4887238f5ba01",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 126.42,
+ "bytes": 758880,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "사회, 정책 및 범죄",
+   "start": 5.64
+  },
+  {
+   "title": "산업, 경제, 부동산",
+   "start": 29.92
+  },
+  {
+   "title": "연예, 방송",
+   "start": 56.24
+  },
+  {
+   "title": "중국 및 해외 이슈",
+   "start": 73.11
+  },
+  {
+   "title": "사건, 생활 근황",
+   "start": 88.46
+  },
+  {
+   "title": "고민, 정보, 유머",
+   "start": 103.25
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-18T00:30:39+09:00",
+ "latency": 30.4
+}
