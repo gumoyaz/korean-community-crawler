@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "source_sha": "557476a77f230fad",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 101.61,
+ "bytes": 609984,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "박보영과 공명 열애설",
+   "start": 5.69
+  },
+  {
+   "title": "연예인 소식",
+   "start": 19.3
+  },
+  {
+   "title": "음식 및 지역 소식",
+   "start": 34.09
+  },
+  {
+   "title": "네이버 및 정치 관련 이슈",
+   "start": 53.76
+  },
+  {
+   "title": "일상 및 경험담",
+   "start": 69.88
+  },
+  {
+   "title": "기타 화제 글",
+   "start": 87.46
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2027-01-03T00:20:26+09:00",
+ "latency": 25.6
+}

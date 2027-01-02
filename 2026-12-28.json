@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-28",
+ "source_sha": "12e052193eb6cf61",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 91.09,
+ "bytes": 546912,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "스트리밍 플랫폼 치지직과 SOOP 관련 소식",
+   "start": 5.3
+  },
+  {
+   "title": "보일러 업체와 기사 관련 글",
+   "start": 19.44
+  },
+  {
+   "title": "유명인 근황과 소식",
+   "start": 27.6
+  },
+  {
+   "title": "각종 사건과 갈등 사례",
+   "start": 42.32
+  },
+  {
+   "title": "연애와 결혼, 일상 사연",
+   "start": 63.19
+  },
+  {
+   "title": "사회와 정치, 세무 관련 소식",
+   "start": 74.91
+  }
+ ],
+ "boundary": "partial",
+ "generated_at": "2026-12-29T00:20:32+09:00",
+ "latency": 21.0
+}

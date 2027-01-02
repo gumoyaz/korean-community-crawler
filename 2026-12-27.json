@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "source_sha": "d43b3bac419a864f",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 153.59,
+ "bytes": 921888,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "스트리밍 플랫폼 치지직, SOOP 및 아이쇼스피드",
+   "start": 6.08
+  },
+  {
+   "title": "한국은행 지방 이전 논란",
+   "start": 31.31
+  },
+  {
+   "title": "연예인 소식",
+   "start": 53.1
+  },
+  {
+   "title": "교통 및 폭설 관련 이슈",
+   "start": 76.68
+  },
+  {
+   "title": "정치 및 사회, 역사 이슈",
+   "start": 95.14
+  },
+  {
+   "title": "일상 및 유머",
+   "start": 121.84
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-28T00:20:42+09:00",
+ "latency": 30.3
+}

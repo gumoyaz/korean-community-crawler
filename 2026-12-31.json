@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-31",
+ "source_sha": "1e22cdd9d5ea4959",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 132.88,
+ "bytes": 797616,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "연예, 방송가 소식",
+   "start": 6.7
+  },
+  {
+   "title": "소비자, 할인, 기업 이슈",
+   "start": 37.97
+  },
+  {
+   "title": "사회, 교통, 사건",
+   "start": 67.75
+  },
+  {
+   "title": "정치, 시사",
+   "start": 90.44
+  },
+  {
+   "title": "인터넷, 방송, 유머",
+   "start": 103.56
+  },
+  {
+   "title": "연애, 관계, 일상",
+   "start": 116.52
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2027-01-01T00:20:31+09:00",
+ "latency": 27.1
+}

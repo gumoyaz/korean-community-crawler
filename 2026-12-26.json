@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-26",
+ "source_sha": "6ebff6e9542ce1cb",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 111.34,
+ "bytes": 668448,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "츄 인스타그램 근황",
+   "start": 6.43
+  },
+  {
+   "title": "한국은행 및 금융기관 관련 소식",
+   "start": 17.01
+  },
+  {
+   "title": "아이쇼스피드 라이브 방송",
+   "start": 32.87
+  },
+  {
+   "title": "연예인 및 인물 관련 소식",
+   "start": 42.44
+  },
+  {
+   "title": "이지영 이투스 강의 중단 발표",
+   "start": 70.33
+  },
+  {
+   "title": "연말 가요 대상과 둠스데이",
+   "start": 80.15
+  },
+  {
+   "title": "아웃백 가격과 사회, 해외 소식",
+   "start": 92.53
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-27T00:20:31+09:00",
+ "latency": 24.1
+}

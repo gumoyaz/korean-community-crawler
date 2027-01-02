@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "source_sha": "a426fa5ddc1c8e35",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 121.59,
+ "bytes": 729936,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "정치 및 사회 이슈",
+   "start": 6.79
+  },
+  {
+   "title": "연예 및 방송",
+   "start": 31.93
+  },
+  {
+   "title": "경제 및 기업",
+   "start": 63.96
+  },
+  {
+   "title": "지역 및 일상",
+   "start": 93.5
+  },
+  {
+   "title": "기타 화제",
+   "start": 112.87
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-31T00:20:48+09:00",
+ "latency": 27.5
+}

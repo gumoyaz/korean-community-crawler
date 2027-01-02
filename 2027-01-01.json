@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-01",
+ "source_sha": "209eb9edda9dc651",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 110.33,
+ "bytes": 662400,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "연예계 소식",
+   "start": 5.29
+  },
+  {
+   "title": "유튜버 근황 및 발언",
+   "start": 28.06
+  },
+  {
+   "title": "주거 및 생활 이슈",
+   "start": 47.96
+  },
+  {
+   "title": "사회 및 시사",
+   "start": 65.03
+  },
+  {
+   "title": "해외 및 지리, 역사",
+   "start": 79.3
+  },
+  {
+   "title": "게임 및 새해 정보",
+   "start": 97.14
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2027-01-02T00:40:31+09:00",
+ "latency": 25.8
+}

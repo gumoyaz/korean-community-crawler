@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-29",
+ "source_sha": "96c6c59f146b13cd",
+ "script_version": 1,
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Kore",
+ "duration": 143.93,
+ "bytes": 864000,
+ "kbps": 48,
+ "sections": [
+  {
+   "title": "성심당 사고와 연말 한파 소식",
+   "start": 7.01
+  },
+  {
+   "title": "만화 및 인물 근황",
+   "start": 39.24
+  },
+  {
+   "title": "헬스장과 일상, 직장 이야기",
+   "start": 55.01
+  },
+  {
+   "title": "결혼과 가족 사연",
+   "start": 76.46
+  },
+  {
+   "title": "연애 갈등 및 이별 소식",
+   "start": 103.38
+  },
+  {
+   "title": "사회, 기타 화제",
+   "start": 119.4
+  }
+ ],
+ "boundary": "snap",
+ "generated_at": "2026-12-30T00:20:33+09:00",
+ "latency": 27.8
+}
